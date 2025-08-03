@@ -1,0 +1,10 @@
+# Ignore large text files
+*.txt
+
+# Ignore data folders with large files (adjust names as needed)
+NO_AL_HM/
+NO_AL_NLARX/
+
+# Ignore other large file types you want to exclude
+*.zip
+*.mat

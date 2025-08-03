@@ -1,0 +1,74 @@
+%implements "chartSource" "C"
+%function ChartConfig(block, system) void
+  %createrecord chartConfiguration { ...
+          executeAtInitialization  0 ...
+  }
+  %return chartConfiguration
+%endfunction
+%function ChartDataMap(block, system) void
+  %createrecord ChartDataElements {\
+    NumChartData   8 \
+    ChartDataDefaults {\
+      RecordType   "ChartData"\
+      Dimensions   []\
+      IsTestPoint  0\
+    }\
+    ChartData {\
+      Name         "T_SY"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "LPTN:2236:277-281"\
+    }\
+    ChartData {\
+      Name         "T_SY_not_empty"\
+      Description  "EmlPersistentSentinel"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "LPTN:2236:277-281"\
+    }\
+    ChartData {\
+      Name         "T_SW"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "LPTN:2236:282-286"\
+    }\
+    ChartData {\
+      Name         "T_SW_not_empty"\
+      Description  "EmlPersistentSentinel"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "LPTN:2236:282-286"\
+    }\
+    ChartData {\
+      Name         "T_ST"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "LPTN:2236:287-291"\
+    }\
+    ChartData {\
+      Name         "T_ST_not_empty"\
+      Description  "EmlPersistentSentinel"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "LPTN:2236:287-291"\
+    }\
+    ChartData {\
+      Name         "T_PM"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "LPTN:2236:292-296"\
+    }\
+    ChartData {\
+      Name         "T_PM_not_empty"\
+      Description  "EmlPersistentSentinel"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "LPTN:2236:292-296"\
+    }\
+  }
+  %return ChartDataElements
+%endfunction

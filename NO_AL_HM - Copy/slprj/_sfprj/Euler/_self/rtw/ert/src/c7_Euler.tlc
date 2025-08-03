@@ -1,0 +1,74 @@
+%implements "chartSource" "C"
+%function ChartConfig(block, system) void
+  %createrecord chartConfiguration { ...
+          executeAtInitialization  0 ...
+  }
+  %return chartConfiguration
+%endfunction
+%function ChartDataMap(block, system) void
+  %createrecord ChartDataElements {\
+    NumChartData   8 \
+    ChartDataDefaults {\
+      RecordType   "ChartData"\
+      Dimensions   []\
+      IsTestPoint  0\
+    }\
+    ChartData {\
+      Name         "T_SY"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "Euler:2406:289-293"\
+    }\
+    ChartData {\
+      Name         "T_SY_not_empty"\
+      Description  "EmlPersistentSentinel"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "Euler:2406:289-293"\
+    }\
+    ChartData {\
+      Name         "T_SW"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "Euler:2406:294-298"\
+    }\
+    ChartData {\
+      Name         "T_SW_not_empty"\
+      Description  "EmlPersistentSentinel"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "Euler:2406:294-298"\
+    }\
+    ChartData {\
+      Name         "T_ST"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "Euler:2406:299-303"\
+    }\
+    ChartData {\
+      Name         "T_ST_not_empty"\
+      Description  "EmlPersistentSentinel"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "Euler:2406:299-303"\
+    }\
+    ChartData {\
+      Name         "T_PM"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "Euler:2406:304-308"\
+    }\
+    ChartData {\
+      Name         "T_PM_not_empty"\
+      Description  "EmlPersistentSentinel"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "Euler:2406:304-308"\
+    }\
+  }
+  %return ChartDataElements
+%endfunction

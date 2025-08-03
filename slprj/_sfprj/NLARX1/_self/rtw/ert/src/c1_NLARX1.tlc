@@ -1,0 +1,578 @@
+%implements "chartSource" "C"
+%function ChartConfig(block, system) void
+  %createrecord chartConfiguration { ...
+          executeAtInitialization  0 ...
+  }
+  %return chartConfiguration
+%endfunction
+%function ChartDataMap(block, system) void
+  %createrecord ChartDataElements {\
+    NumChartData   80 \
+    ChartDataDefaults {\
+      RecordType   "ChartData"\
+      Dimensions   []\
+      IsTestPoint  0\
+    }\
+    ChartData {\
+      Name         "y1"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:149-151"\
+    }\
+    ChartData {\
+      Name         "y1_not_empty"\
+      Description  "EmlPersistentSentinel"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:149-151"\
+    }\
+    ChartData {\
+      Name         "y2"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:152-154"\
+    }\
+    ChartData {\
+      Name         "y2_not_empty"\
+      Description  "EmlPersistentSentinel"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:152-154"\
+    }\
+    ChartData {\
+      Name         "y3"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:155-157"\
+    }\
+    ChartData {\
+      Name         "y3_not_empty"\
+      Description  "EmlPersistentSentinel"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:155-157"\
+    }\
+    ChartData {\
+      Name         "y4"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:158-160"\
+    }\
+    ChartData {\
+      Name         "y4_not_empty"\
+      Description  "EmlPersistentSentinel"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:158-160"\
+    }\
+    ChartData {\
+      Name         "u1_1"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:161-165"\
+    }\
+    ChartData {\
+      Name         "u1_1_not_empty"\
+      Description  "EmlPersistentSentinel"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:161-165"\
+    }\
+    ChartData {\
+      Name         "u1_2"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:166-170"\
+    }\
+    ChartData {\
+      Name         "u1_2_not_empty"\
+      Description  "EmlPersistentSentinel"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:166-170"\
+    }\
+    ChartData {\
+      Name         "u1_3"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:171-175"\
+    }\
+    ChartData {\
+      Name         "u1_3_not_empty"\
+      Description  "EmlPersistentSentinel"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:171-175"\
+    }\
+    ChartData {\
+      Name         "u1_4"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:176-180"\
+    }\
+    ChartData {\
+      Name         "u1_4_not_empty"\
+      Description  "EmlPersistentSentinel"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:176-180"\
+    }\
+    ChartData {\
+      Name         "u2_1"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:181-185"\
+    }\
+    ChartData {\
+      Name         "u2_1_not_empty"\
+      Description  "EmlPersistentSentinel"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:181-185"\
+    }\
+    ChartData {\
+      Name         "u2_2"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:186-190"\
+    }\
+    ChartData {\
+      Name         "u2_2_not_empty"\
+      Description  "EmlPersistentSentinel"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:186-190"\
+    }\
+    ChartData {\
+      Name         "u2_3"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:191-195"\
+    }\
+    ChartData {\
+      Name         "u2_3_not_empty"\
+      Description  "EmlPersistentSentinel"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:191-195"\
+    }\
+    ChartData {\
+      Name         "u2_4"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:196-200"\
+    }\
+    ChartData {\
+      Name         "u2_4_not_empty"\
+      Description  "EmlPersistentSentinel"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:196-200"\
+    }\
+    ChartData {\
+      Name         "u3_1"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:201-205"\
+    }\
+    ChartData {\
+      Name         "u3_1_not_empty"\
+      Description  "EmlPersistentSentinel"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:201-205"\
+    }\
+    ChartData {\
+      Name         "u3_2"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:206-210"\
+    }\
+    ChartData {\
+      Name         "u3_2_not_empty"\
+      Description  "EmlPersistentSentinel"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:206-210"\
+    }\
+    ChartData {\
+      Name         "u3_3"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:211-215"\
+    }\
+    ChartData {\
+      Name         "u3_3_not_empty"\
+      Description  "EmlPersistentSentinel"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:211-215"\
+    }\
+    ChartData {\
+      Name         "u3_4"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:216-220"\
+    }\
+    ChartData {\
+      Name         "u3_4_not_empty"\
+      Description  "EmlPersistentSentinel"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:216-220"\
+    }\
+    ChartData {\
+      Name         "u4_1"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:229-233"\
+    }\
+    ChartData {\
+      Name         "u4_1_not_empty"\
+      Description  "EmlPersistentSentinel"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:229-233"\
+    }\
+    ChartData {\
+      Name         "u4_2"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:234-238"\
+    }\
+    ChartData {\
+      Name         "u4_2_not_empty"\
+      Description  "EmlPersistentSentinel"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:234-238"\
+    }\
+    ChartData {\
+      Name         "u4_3"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:239-243"\
+    }\
+    ChartData {\
+      Name         "u4_3_not_empty"\
+      Description  "EmlPersistentSentinel"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:239-243"\
+    }\
+    ChartData {\
+      Name         "u4_4"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:244-248"\
+    }\
+    ChartData {\
+      Name         "u4_4_not_empty"\
+      Description  "EmlPersistentSentinel"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:244-248"\
+    }\
+    ChartData {\
+      Name         "u5_1"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:257-261"\
+    }\
+    ChartData {\
+      Name         "u5_1_not_empty"\
+      Description  "EmlPersistentSentinel"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:257-261"\
+    }\
+    ChartData {\
+      Name         "u5_2"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:262-266"\
+    }\
+    ChartData {\
+      Name         "u5_2_not_empty"\
+      Description  "EmlPersistentSentinel"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:262-266"\
+    }\
+    ChartData {\
+      Name         "u5_3"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:267-271"\
+    }\
+    ChartData {\
+      Name         "u5_3_not_empty"\
+      Description  "EmlPersistentSentinel"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:267-271"\
+    }\
+    ChartData {\
+      Name         "u5_4"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:272-276"\
+    }\
+    ChartData {\
+      Name         "u5_4_not_empty"\
+      Description  "EmlPersistentSentinel"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:272-276"\
+    }\
+    ChartData {\
+      Name         "u6_1"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:285-289"\
+    }\
+    ChartData {\
+      Name         "u6_1_not_empty"\
+      Description  "EmlPersistentSentinel"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:285-289"\
+    }\
+    ChartData {\
+      Name         "u6_2"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:290-294"\
+    }\
+    ChartData {\
+      Name         "u6_2_not_empty"\
+      Description  "EmlPersistentSentinel"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:290-294"\
+    }\
+    ChartData {\
+      Name         "u6_3"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:295-299"\
+    }\
+    ChartData {\
+      Name         "u6_3_not_empty"\
+      Description  "EmlPersistentSentinel"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:295-299"\
+    }\
+    ChartData {\
+      Name         "u6_4"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:300-304"\
+    }\
+    ChartData {\
+      Name         "u6_4_not_empty"\
+      Description  "EmlPersistentSentinel"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:300-304"\
+    }\
+    ChartData {\
+      Name         "u7_1"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:313-317"\
+    }\
+    ChartData {\
+      Name         "u7_1_not_empty"\
+      Description  "EmlPersistentSentinel"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:313-317"\
+    }\
+    ChartData {\
+      Name         "u7_2"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:318-322"\
+    }\
+    ChartData {\
+      Name         "u7_2_not_empty"\
+      Description  "EmlPersistentSentinel"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:318-322"\
+    }\
+    ChartData {\
+      Name         "u7_3"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:323-327"\
+    }\
+    ChartData {\
+      Name         "u7_3_not_empty"\
+      Description  "EmlPersistentSentinel"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:323-327"\
+    }\
+    ChartData {\
+      Name         "u7_4"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:328-332"\
+    }\
+    ChartData {\
+      Name         "u7_4_not_empty"\
+      Description  "EmlPersistentSentinel"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:328-332"\
+    }\
+    ChartData {\
+      Name         "u8_1"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:341-345"\
+    }\
+    ChartData {\
+      Name         "u8_1_not_empty"\
+      Description  "EmlPersistentSentinel"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:341-345"\
+    }\
+    ChartData {\
+      Name         "u8_2"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:346-350"\
+    }\
+    ChartData {\
+      Name         "u8_2_not_empty"\
+      Description  "EmlPersistentSentinel"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:346-350"\
+    }\
+    ChartData {\
+      Name         "u8_3"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:351-355"\
+    }\
+    ChartData {\
+      Name         "u8_3_not_empty"\
+      Description  "EmlPersistentSentinel"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:351-355"\
+    }\
+    ChartData {\
+      Name         "u8_4"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:356-360"\
+    }\
+    ChartData {\
+      Name         "u8_4_not_empty"\
+      Description  "EmlPersistentSentinel"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:356-360"\
+    }\
+    ChartData {\
+      Name         "y1_2"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:429-433"\
+    }\
+    ChartData {\
+      Name         "y1_2_not_empty"\
+      Description  "EmlPersistentSentinel"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:429-433"\
+    }\
+    ChartData {\
+      Name         "y2_2"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:434-438"\
+    }\
+    ChartData {\
+      Name         "y2_2_not_empty"\
+      Description  "EmlPersistentSentinel"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:434-438"\
+    }\
+    ChartData {\
+      Name         "y3_2"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:439-443"\
+    }\
+    ChartData {\
+      Name         "y3_2_not_empty"\
+      Description  "EmlPersistentSentinel"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:439-443"\
+    }\
+    ChartData {\
+      Name         "y4_2"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:444-448"\
+    }\
+    ChartData {\
+      Name         "y4_2_not_empty"\
+      Description  "EmlPersistentSentinel"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "NLARX1:1012:444-448"\
+    }\
+  }
+  %return ChartDataElements
+%endfunction

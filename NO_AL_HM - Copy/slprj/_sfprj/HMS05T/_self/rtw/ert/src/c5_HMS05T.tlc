@@ -1,0 +1,186 @@
+%implements "chartSource" "C"
+%function ChartConfig(block, system) void
+  %createrecord chartConfiguration { ...
+          executeAtInitialization  0 ...
+  }
+  %return chartConfiguration
+%endfunction
+%function ChartDataMap(block, system) void
+  %createrecord ChartDataElements {\
+    NumChartData   24 \
+    ChartDataDefaults {\
+      RecordType   "ChartData"\
+      Dimensions   []\
+      IsTestPoint  0\
+    }\
+    ChartData {\
+      Name         "x1"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "HMS05T:1860:374-376"\
+    }\
+    ChartData {\
+      Name         "x1_not_empty"\
+      Description  "EmlPersistentSentinel"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "HMS05T:1860:374-376"\
+    }\
+    ChartData {\
+      Name         "x2"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "HMS05T:1860:377-379"\
+    }\
+    ChartData {\
+      Name         "x2_not_empty"\
+      Description  "EmlPersistentSentinel"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "HMS05T:1860:377-379"\
+    }\
+    ChartData {\
+      Name         "x3"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "HMS05T:1860:380-382"\
+    }\
+    ChartData {\
+      Name         "x3_not_empty"\
+      Description  "EmlPersistentSentinel"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "HMS05T:1860:380-382"\
+    }\
+    ChartData {\
+      Name         "x4"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "HMS05T:1860:383-385"\
+    }\
+    ChartData {\
+      Name         "x4_not_empty"\
+      Description  "EmlPersistentSentinel"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "HMS05T:1860:383-385"\
+    }\
+    ChartData {\
+      Name         "x5"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "HMS05T:1860:386-388"\
+    }\
+    ChartData {\
+      Name         "x5_not_empty"\
+      Description  "EmlPersistentSentinel"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "HMS05T:1860:386-388"\
+    }\
+    ChartData {\
+      Name         "x6"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "HMS05T:1860:389-391"\
+    }\
+    ChartData {\
+      Name         "x6_not_empty"\
+      Description  "EmlPersistentSentinel"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "HMS05T:1860:389-391"\
+    }\
+    ChartData {\
+      Name         "x7"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "HMS05T:1860:392-394"\
+    }\
+    ChartData {\
+      Name         "x7_not_empty"\
+      Description  "EmlPersistentSentinel"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "HMS05T:1860:392-394"\
+    }\
+    ChartData {\
+      Name         "x8"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "HMS05T:1860:395-397"\
+    }\
+    ChartData {\
+      Name         "x8_not_empty"\
+      Description  "EmlPersistentSentinel"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "HMS05T:1860:395-397"\
+    }\
+    ChartData {\
+      Name         "T_SY"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "HMS05T:1860:398-402"\
+    }\
+    ChartData {\
+      Name         "T_SY_not_empty"\
+      Description  "EmlPersistentSentinel"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "HMS05T:1860:398-402"\
+    }\
+    ChartData {\
+      Name         "T_SW"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "HMS05T:1860:403-407"\
+    }\
+    ChartData {\
+      Name         "T_SW_not_empty"\
+      Description  "EmlPersistentSentinel"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "HMS05T:1860:403-407"\
+    }\
+    ChartData {\
+      Name         "T_ST"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "HMS05T:1860:408-412"\
+    }\
+    ChartData {\
+      Name         "T_ST_not_empty"\
+      Description  "EmlPersistentSentinel"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "HMS05T:1860:408-412"\
+    }\
+    ChartData {\
+      Name         "T_PM"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "HMS05T:1860:413-417"\
+    }\
+    ChartData {\
+      Name         "T_PM_not_empty"\
+      Description  "EmlPersistentSentinel"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "HMS05T:1860:413-417"\
+    }\
+  }
+  %return ChartDataElements
+%endfunction
